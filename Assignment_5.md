@@ -1,0 +1,10 @@
+The Linda Hall library wants to come up with a new library card numbering system for students.  The card number’s first 5characters areA-Z, which will normally be the first five characters of the student’s name.  The next character at index 5is a string value either 1, 2, or 3 which represents the different schools; SCE, School of Law, or College of arts and Sciences.  The character at index 6is either 1, 2, 3, or 4.  These are the grade levels; Freshman, Sophomore, Junior, and Senior.The next 2 characters are 0-9, and the last character at index 9 is the check digit to verify the previous values.  The last character is also 0-9.
+
+Answer:
+
+![](https://github.com/anthonymuniz816/CS101L/blob/main/Assignment_5/Screenshots/Screen%20Shot%202021-10-09%20at%2012.11.41%20PM.png?raw=true)
+
+To solve this problem I started by writing each function one by one. Starting with the get_school function, it returned the school the student attends if the right number (1-3) was at index 5. The get_grade function, works very similar to the get_school function, only that it returns the students grade level if the correct number (1-4) is at index 6. The character_value function converted the first 5 elements in the string to a number, in order for them to later be calculated in the get_check_digit function. The get_check_digit function returns a number, this number must match the last character inputted by the user. The verify_check_digit function goes through every character in the string inputted by the user and checks if the user's student id card is valid. Lastly, I just arranged the functions in the main in a way that they would all work together in order to figure out if the user's input is correct or not. If it is correct, the program will output the students school and grade, but if it isn't, the program will output that the card is invalid along with why it is invalid. The program will iterate until the user inputs nothing.
+
+input/output Example:
+![](https://github.com/anthonymuniz816/CS101L/blob/main/Assignment_5/Screenshots/Screen%20Shot%202021-10-09%20at%2012.17.08%20PM.png?raw=true)
