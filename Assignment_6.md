@@ -1,0 +1,9 @@
+The Caesar Cipher is an encryption/decryption method that shifts the alphabet.  For instance, if you have a cipher that shifts by 1, A would become B, B would become C, Z would wrap and become A.  To decrypt that cipher you simply shift by -1.  It is a very simple cipher that is easily broken. We need you to write a utility that Encodes and Decodes a Cipher.  
+
+Answer:
+![](https://github.com/anthonymuniz816/CS101L/blob/main/Assignment_6/Screenshots/Screen%20Shot%202021-10-14%20at%208.49.18%20AM.png?raw=true)
+
+The hardest thing about this program was figuring out how exactly I was going to change each character in a user's string depending on if they wanted to decode it or encode it. To solve this problem, I did three if statements, one for if they wanted the program to end, one for if they wanted to encode and lastly, one for if they wanted to decode. For encoding, I set up a for loop for i in the user's text, then I made a new variable that retrieved the ord() of each character in the user's string and added the number inputted by the user when asked the number of shifts. Then I made another variable that would retrieve the character and upper case it. The same thing applies to what I did for decoding it, the only difference was that I subtracted instead of adding the user's desired shifts. Lastly, to make the program end, all I did was do an If statement for if the user inputted 'Q', and if they did, then break. 
+
+Input/Output Example:
+![](https://github.com/anthonymuniz816/CS101L/blob/main/Assignment_6/Screenshots/Screen%20Shot%202021-10-14%20at%208.53.44%20AM.png?raw=true)
